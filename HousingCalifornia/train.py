@@ -98,7 +98,7 @@ print("Test RMSE:", rmse)
 # -----------------------------
 # 7. Save model and pipeline
 # -----------------------------
-joblib.dump(model, "model.pkl")
+joblib.dump(model, "model.pkl",compress=3)
 joblib.dump(full_pipeline, "pipeline.pkl")
 
 print("Model and pipeline saved successfully.")
